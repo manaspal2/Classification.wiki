@@ -1,6 +1,5 @@
-====To measure classification models, there are certain parameters that could help us to decide how well the model is performing with the test data.
+To measure classification models, there are certain parameters that could help us to decide how well the model is performing with the test data.
 For instance, we are trying to identify a fraudulent transaction.
-
 
 
                             *Real Level*
